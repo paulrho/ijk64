@@ -1,6 +1,8 @@
 ijk64
 =====
 
+> **Note:** Looking for the newest code? Switch to the **[`latest` branch](../tree/latest)** to view the most recent updates.
+
 C64 like (approximate) emulator in pure java - experimental but extensible
 
 Now with just-in-time-compile which gets 50x+ speed increase on mp2.basic (heavy maths)
