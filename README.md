@@ -1,7 +1,8 @@
 ijk64
 =====
 
-> **Note:** Looking for the newest code? Switch to the **[`latest` branch](../tree/latest)** to view the most recent updates.
+> [!NOTE]
+> Looking for the newest code? Switch to the **[`latest` branch](https://github.com/paulrho/ijk64/tree/latest)** to view the most recent updates.
 
 C64 like (approximate) emulator in pure java - experimental but extensible
 
